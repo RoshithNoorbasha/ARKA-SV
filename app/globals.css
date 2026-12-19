@@ -1,0 +1,9 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+body{@apply bg-slate-100 text-slate-800 antialiased}
+.inp{@apply w-full rounded-xl border border-slate-200 bg-white px-3.5 py-3 text-base outline-none transition focus:border-sun focus:ring-4 focus:ring-sun/20}
+.lbl{@apply mb-1.5 mt-4 block text-sm font-medium text-slate-600}
+.btn{@apply inline-flex items-center justify-center gap-2 rounded-xl px-4 py-2.5 text-sm font-semibold transition active:scale-95}
+.b-sun{@apply bg-sun text-navy hover:bg-sun-600 hover:text-white}
+.b-ok{@apply bg-emerald-600 text-white hover:bg-emerald-700}
+.b-alt{@apply bg-slate-100 text-slate-700 hover:bg-slate-200}
+.b-bad{@apply bg-red-50 text-red-600 hover:bg-red-100}
